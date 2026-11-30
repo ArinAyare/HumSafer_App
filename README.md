@@ -26,7 +26,7 @@ The platform aims to make travel safer and more informed with quick access to sa
 
 ---
 
-## Installation & Setup
+Installation & Setup
 
 ### Clone the repository
 ```bash
